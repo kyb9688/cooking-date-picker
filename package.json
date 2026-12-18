@@ -1,0 +1,9 @@
+{
+  "name": "cooking-date-picker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "요리 모임 날짜 맞추기 (2026.12 ~ 2027.01) — 카톡방 공유용 모바일 웹앱",
+  "engines": {
+    "node": ">=18"
+  }
+}
